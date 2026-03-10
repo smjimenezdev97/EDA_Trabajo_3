@@ -35,7 +35,7 @@ Se crearon dos variables nuevas: `ci_range` (rango del intervalo de confianza de
 
 ## Análisis Exploratorio (EDA)
 
-A continuación se presenta el happiness score promedio por región:
+A continuación se presenta el happiness score promedio por cada región:
 
 | Región | Media | Mediana | Desv. Estándar | Países |
 |--------|-------|---------|----------------|--------|
